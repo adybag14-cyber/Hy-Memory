@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hy-memory"
-version = "2.0.5+agent.2"
+version = "2.0.5+agent.3"
 description = "HY Memory - Industrial-grade dual-system cognitive memory framework"
 readme = "README.md"
 # Matches the Agent host baseline and allows patched Pillow/filelock releases.
@@ -20,7 +20,7 @@ dependencies = [
     "openai>=1.40,<3",
     "python-dotenv",
     "pyyaml",
-    "chromadb @ git+https://github.com/adybag14-cyber/chroma.git@8f60a3606141bf1b388e0df57faf4982580a9384",
+    "chromadb @ git+https://github.com/adybag14-cyber/chroma.git@8f666e6778f8b44f4e8837df5328dc0718565ba3",
     "kuzu",
     "langdetect",
     "scikit-learn",
@@ -41,7 +41,7 @@ graph = ["neo4j"]
 mysql = ["aiomysql"]
 rerank = ["torch", "transformers>=5.20.2", "fsspec>=2026.9.0"]
 all = [
-    "chromadb @ git+https://github.com/adybag14-cyber/chroma.git@8f60a3606141bf1b388e0df57faf4982580a9384",
+    "chromadb @ git+https://github.com/adybag14-cyber/chroma.git@8f666e6778f8b44f4e8837df5328dc0718565ba3",
     "qdrant-client",
     "fastembed",
     "pillow>=13.0.0",
