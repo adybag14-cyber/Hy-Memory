@@ -496,8 +496,8 @@ wheels = [
 
 [[package]]
 name = "chromadb"
-version = "1.5.9+agent.3"
-source = { git = "https://github.com/adybag14-cyber/chroma.git?rev=8f666e6778f8b44f4e8837df5328dc0718565ba3#8f666e6778f8b44f4e8837df5328dc0718565ba3" }
+version = "1.5.9+agent.4"
+source = { git = "https://github.com/adybag14-cyber/chroma.git?rev=12aa546965cc7490ee59902d38fdceff18a17758#12aa546965cc7490ee59902d38fdceff18a17758" }
 dependencies = [
     { name = "anyio" },
     { name = "bcrypt" },
@@ -1121,7 +1121,7 @@ wheels = [
 
 [[package]]
 name = "hy-memory"
-version = "2.0.5+agent.3"
+version = "2.0.5+agent.4"
 source = { editable = "." }
 dependencies = [
     { name = "chromadb" },
@@ -1184,8 +1184,8 @@ rerank = [
 requires-dist = [
     { name = "aiomysql", marker = "extra == 'all'" },
     { name = "aiomysql", marker = "extra == 'mysql'" },
-    { name = "chromadb", git = "https://github.com/adybag14-cyber/chroma.git?rev=8f666e6778f8b44f4e8837df5328dc0718565ba3" },
-    { name = "chromadb", marker = "extra == 'all'", git = "https://github.com/adybag14-cyber/chroma.git?rev=8f666e6778f8b44f4e8837df5328dc0718565ba3" },
+    { name = "chromadb", git = "https://github.com/adybag14-cyber/chroma.git?rev=12aa546965cc7490ee59902d38fdceff18a17758" },
+    { name = "chromadb", marker = "extra == 'all'", git = "https://github.com/adybag14-cyber/chroma.git?rev=12aa546965cc7490ee59902d38fdceff18a17758" },
     { name = "faiss-cpu", marker = "extra == 'all'" },
     { name = "faiss-cpu", marker = "extra == 'faiss'" },
     { name = "fastembed", marker = "extra == 'all'" },
