@@ -1,10 +1,10 @@
 # Agent's HY Memory dependency patch
 
 This branch retains HY Memory functionality and is based on the published
-`hy-memory-v2.0.5` source. Its downstream version is `2.0.5+agent.3`.
+`hy-memory-v2.0.5` source. Its downstream version is `2.0.5+agent.4`.
 
 Both the core and `all` extra require the exact reviewed ChromaDB security
-commit `8f666e6778f8b44f4e8837df5328dc0718565ba3` from
+commit `12aa546965cc7490ee59902d38fdceff18a17758` from
 `adybag14-cyber/chroma`. The ordinary PyPI `chromadb==1.5.9` package is not a
 substitute: it is still affected by CVE-2026-45829, CVE-2026-45830,
 CVE-2026-45831, and CVE-2026-45833. See that fork's `SECURITY-AGENT.md` and
@@ -36,8 +36,17 @@ are not upstream PyPI releases.
 
 ## December downstream lock refresh
 
-The +agent.3 SDK consumes the merged storage fork above, with Arrow and
+The +agent.3 SDK used the previous storage fork, with Arrow and
 Parquet 59.3.3 and the updated locking, OAuth and telemetry dependencies.
 Keep the SDK and MemHub pins immutable and scan their separate lockfiles
 alongside the exact native Cargo.lock. Do not substitute the old published
 wheel or infer that unscored advisories are fixed from a severity gate.
+
+### Compatible storage pins (+agent.4)
+
+The SDK and MemHub both select the Chroma commit named at the top of
+this note. MemHub consumes the exact SDK source at
+`894d61de36eca8aa2999bc504c143415ca2824d1`. Check both Python locks
+and the nested Cargo.lock together; the native pin updates do not
+address the remaining unscored Python advisories. No data-layout or
+adapter changes are part of this refresh.

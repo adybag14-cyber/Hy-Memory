@@ -12,9 +12,9 @@ dependencies = [
     "fastapi>=0.141.1",
     "filelock>=4.3.2,<5",
     # Reviewed SDK source validated against MemHub's permission and recall contracts.
-    "hy-memory @ git+https://github.com/adybag14-cyber/Hy-Memory.git@ef06c4a0ff9921e57d36ff6c8c8a532f701b8255",
+    "hy-memory @ git+https://github.com/adybag14-cyber/Hy-Memory.git@894d61de36eca8aa2999bc504c143415ca2824d1",
     # Retrieval's derived vector index directly consumes these locked versions.
-    "chromadb @ git+https://github.com/adybag14-cyber/chroma.git@8f666e6778f8b44f4e8837df5328dc0718565ba3",
+    "chromadb @ git+https://github.com/adybag14-cyber/chroma.git@12aa546965cc7490ee59902d38fdceff18a17758",
     "numpy==2.5.2",
     "httpx>=0.28.1",
     "keyring>=25.7.0",
